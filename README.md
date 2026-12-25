@@ -11,6 +11,8 @@
 
 ### 🚀 Currently building
 
+⚔️ **[OSRS Boss Simulator](https://osrs.brownsey.co.uk)** — I built a simulator to test Old School RuneScape boss strategies and replay the fastest clears. In a tool-assisted speedrun (TAS), the simulator times each move, attack and gear switch to the exact game tick.
+
 🦷 **[Dentistry Revision](https://dentistry.brownsey.co.uk)** — an interactive revision platform for the UK **ORE & LDS dental exams**, with mock questions and an AI learning assistant powered by **Supabase + OpenRouter**.
 
 🦷 **[Physio Exericise Generator and Anatomy Revision](https://physio.brownsey.co.uk/)** 
